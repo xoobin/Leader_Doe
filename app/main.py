@@ -112,6 +112,9 @@ STATIC = Path(__file__).parent / "static"
 app.mount("/static", StaticFiles(directory=STATIC), name="static")
 
 @app.get("/")
+def landing(): return FileResponse(STATIC / "landing.html")
+
+@app.get("/app")
 def home(): return FileResponse(STATIC / "index.html")
 
 @app.exception_handler(RequestValidationError)
