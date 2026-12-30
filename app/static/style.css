@@ -23,9 +23,9 @@ input,select,textarea,button,.btn{font:inherit;width:100%;min-height:48px;paddin
 input,select,textarea{display:block;margin-top:8px;font-size:1rem;font-weight:400}
 input[type=checkbox],input[type=radio]{display:inline;width:auto;min-height:0;margin:0 8px 0 0}
 button,.btn{display:flex;align-items:center;justify-content:center;margin-bottom:8px;border-color:#111;font-weight:600;text-decoration:none;cursor:pointer}
-.main{background:#1d4ed8;border-color:#1d4ed8;color:#fff}
+.main{background:#5b43ea;border-color:#5b43ea;color:#fff}
 :disabled{opacity:.4;cursor:default}
-:focus-visible{outline:2px solid #1d4ed8;outline-offset:2px}
+:focus-visible{outline:2px solid #5b43ea;outline-offset:2px}
 
 /* 보조 동작은 차분하게 */
 #copy{width:auto;min-height:40px;font-size:.875rem}
@@ -36,3 +36,10 @@ button,.btn{display:flex;align-items:center;justify-content:center;margin-bottom
 #msg{position:sticky;top:0;background:#f2f2f2;font-size:.875rem;font-weight:600}
 table{width:100%;border-collapse:collapse;font-size:.875rem}
 td,th{border-bottom:1px solid #eee;padding:16px 8px;text-align:left}
+
+/* 서비스 화면: 카드형 */
+body{background:#f7f6fe;color:#27243a}
+header{max-width:none;background:#fff;border-bottom:1px solid #e6e4f2;text-align:center}
+section{background:#fff;border:1px solid #e6e4f2;border-radius:16px;padding:24px;margin-top:16px;box-shadow:0 2px 12px rgba(74,50,204,.06)}
+.tag{border-color:#e3defd;background:#e3defd;color:#4a32cc;padding:4px 12px}
+.btn,button{border-color:#cfc8fa}
